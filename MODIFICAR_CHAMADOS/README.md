@@ -1,12 +1,12 @@
-# 📋 MODIFICAR CHAMADOS - Automação ClickUp -> Oracle
+# MODIFICAR CHAMADOS - Automação ClickUp -> Oracle
 
-## 📝 Descrição
+## Descrição
 
 Automação que processa tasks do ClickUp e executa operações no Oracle:
 - **CANCELAR**: Cancela chamados no sistema
 - **REABRIR**: Reabre chamados no sistema
 
-## 📁 Arquivos
+## Arquivos
 
 ### Scripts Principais
 - `modificar chamados.py` - Script principal (executa entre 08h-12h e 13h-18h)
@@ -16,7 +16,7 @@ Automação que processa tasks do ClickUp e executa operações no Oracle:
 - `diagnose_detalhado.py` - Diagnóstico completo com análise detalhada
 - `diagnose_clickup.py` - Diagnóstico rápido
 
-## 🚀 Como Usar
+## Como Usar
 
 ### 1. Executar a Automação
 ```powershell
@@ -33,7 +33,7 @@ python teste_sem_horario.py
 python diagnose_detalhado.py
 ```
 
-## ✅ Checklist de Configuração
+## Checklist de Configuração
 
 Ante de executar, certifique-se de:
 
